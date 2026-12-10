@@ -7,31 +7,30 @@ There are three modules and one final project. The modules will get us started o
 mechanics using Python, listed below each module are the learning objectives. 
 
 ## [01_Interacting_with_Python](./01_Interacting_with_Python.md)
-  * Using the `print()` function. The concept of _function_.
-  * Using Python as a calculator.
-  * Concepts of variable, type, assignment.
-  * Special variables: `True`, `False`, `None`.
-  * Supported operations, logical operations. 
-  * Reading error messages.
+  * Demonstrate the `print()` function. 
+  * Define the concept of _function_.
+  * Show Python as a calculator.
+  * Categorize variables, types, and assignments.
+  * Indentify special variables: `True`, `False`, `None`.
+  * Demonstrate logical operations 
+  * Interpret error messages
 
 ## [02_Working_with_Python](./02_Working_with_Python.md)
-  * Good coding habits and file naming
-  * How to define a function and return outputs
-  * How to import libraries
-  * Multidimensional arrays using NumPy
-  * Accessing values and slicing in NumPy arrays
-  * `%%time` magic to time cell execution.
-  * Performance comparison: lists vs NumPy arrays
-  * Basic plotting with `pyplot`.
+  * Demonstrate good coding habits and file naming
+  * Define a function and identify outputs with `return` 
+  * Identify and import libraries for solutions
+  * Build multidimensional arrays using NumPy
+  * Demonstrate indexing and slicing with NumPy arrays
+  * Compare method times with `%%time` magic
+  * Demonstrate basic plotting with `pyplot`.
 
 ## [03_Numerical_error](./03_Numerical_error.md)
-  * Numerical integration with the Euler approximation
-  * The source of truncation errors
-  * The source of roundoff errors
-  * How to time a numerical solution or a function
-  * How to compare solutions
-  * The definition of absolute error and relative error
-  * How a numerical solution converges
+  * Explain numerical integration with the Euler approximation
+  * Determine the source of truncation errors
+  * Determine the source of roundoff errors
+  * Compare numerical solution errors
+  * Define absolute error and relative error
+  * Evaluate numerical solution convergence
 
 ## [HW_01](./HW_01.md)
 
