@@ -21,12 +21,24 @@ We will work through five modules:
 1. [CompMech04-Linear Algebra](module_04/README)
 1. [CompMech05-Boundary Value Problems](module_05/README) **Bonus**
 
-## Course Objectives
+## Course Goals
 
 This course introduces students to computational methods in
 [Python](https://www.python.org/).  The course introduces numerical
 methods, best programming practices, and version control.
 These methods will be applied to a number of physics-based problems.
+
+## Course Learning Objectives
+
+After completing this course, students will be able to:
+- Build engineering solutions in Python
+- Identify [numerical error](module_01/03_Numerical_error)
+- Analyze data with statistics
+- Solve differential equations with numerical integration
+- Define and solve nonlinear problems with
+  [root-finding](module_03/04_Getting_to_the_root)
+- Define systems of linear equations as linear algebra problems
+- Solve linear algebra problems with numerical methods
 
 ## Course Expectations
 Students are expected to create numerical approximations for linear and

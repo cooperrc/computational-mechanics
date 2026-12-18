@@ -7,51 +7,40 @@ learn how to solve engineering problems with Python.
 
 ## [01_Catch_Motion](./01_Catch_Motion.md)
 
-* Work with images and videos in Python using `imageio`.
-* Get interactive figures using the `%matplotlib notebook` command.
-* Capture mouse clicks with Matplotlib's `mpl_connect()`.
-* Observed acceleration of falling bodies is less than $9.8\rm{m/s}^2$.
-* Capture mouse clicks on several video frames using widgets!
-* Projectile motion is like falling under gravity, plus a horizontal velocity.
-* Save our hard work as a numpy .npz file __Check the Problems for loading it back into your session__
+* Make use of images and videos for data using `imageio`.
+* Create interactive figures using the `%matplotlib notebook` command.
+* Utilize mouse clicks with Matplotlib's `mpl_connect()`.
+* Prove acceleration of falling bodies is $9.8\rm{m/s}^2$.
+* Utilize a numpy .npz file to save and load work __Check the Problems for loading it back into your session__
 * Compute numerical derivatives using differences via array slicing.
-* Real data shows free-fall acceleration decreases in magnitude from  $9.8\rm{m/s}^2$.
 
 ## [02_Step_Future](./02_Step_Future.md)
 
-* Integrating an equation of motion numerically.
-* Drawing multiple plots in one figure,
-* Solving initial-value problems numerically
-* Using Euler's method.
-* Euler's method is a first-order method.
-* Freefall with air resistance is a more realistic model.
+* Construct numerical integration of an equation of motion.
+* Solve initial-value problems numerically
+* Demonstrate Euler's method.
+* Criticize Euler's method for numerical integration.
 
 ## [03_Get_Oscillations](./03_Get_Oscillations.md)
 
-* vector form of the spring-mass differential equation
-* Euler's method produces unphysical amplitude growth in oscillatory systems
-* the Euler-Cromer method fixes the amplitude growth (while still being first
+* Create a vector form of the spring-mass differential equation
+* Criticize Euler's method for numerical integration of oscillating
+  systems
+* Compare Euler-Cromer, Runge-Kutta, Implicit Heun and Euler methods method fixes the amplitude growth (while still being first
 * order)
-* Euler-Cromer does show a phase lag after a long simulation
-* a convergence plot confirms the first-order accuracy of Euler's method
-* a convergence plot shows that modified Euler's method, using the derivatives
-* evaluated at the midpoint of the time interval, is a second-order method
-* How to create an implicit integration method
-* The difference between _implicit_ and _explicit_ integration
-* The difference between stable and unstable methods
+* Demonstrate 1st and 2nd order convergence of integration methods
+* Distinguish explicit and implicit integration methods
+* Describe differences in stable and unstable methods
 
 ## [04_Getting_to_the_root](./04_Getting_to_the_root.md)
 
-* How to find the 0 of a function, aka root-finding
-* The difference between a bracketing and an open methods for finding roots
-* Two bracketing methods: incremental search and bisection methods
-* Two open methods: Newton-Raphson and modified secant methods
-* How to measure relative error
-* How to compare root-finding methods
-* How to frame an engineering problem as a root-finding problem
-* Solve an initial value problem with missing initial conditions (the shooting
-* method)
-* _Bonus: In the Problems you'll consider stability of bracketing and open  methods._
+* Construct an engineering problem as a root-finding problem
+* Use root-finding to find the 0 of a function
+* Compare/Contrast bracketing and an open methods for finding roots
+* Compare Two bracketing methods: incremental search and bisection methods
+* Compare Two open methods: Newton-Raphson and modified secant methods
+* Calculate and compare relative error
+* Solve an initial value problem with missing initial conditions (the shooting method)
 
 ## [HW_03](./HW_03.md)
 
