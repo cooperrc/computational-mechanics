@@ -32,7 +32,7 @@
     <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
     <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
   
@@ -287,7 +287,7 @@
       
       
       
-      <li><a href="https://mybinder.org/v2/gh/cooperrc/Jupyter_Community_Manager/master?urlpath=tree/module_02/notebooks/04_Stats_and_Montecarlo.ipynb" target="_blank"
+      <li><a href="https://mybinder.org/v2/gh/cooperrc/computational-mechanics/master?urlpath=tree/module_02/notebooks/04_Stats_and_Montecarlo.ipynb" target="_blank"
    class="btn btn-sm dropdown-item"
    title="Launch on Binder"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -305,7 +305,7 @@
       
       
       
-      <li><a href="https://nanohub.org/tools/compmech/hub/user-redirect/git-pull?repo=https%3A//github.com/cooperrc/Jupyter_Community_Manager&urlpath=tree/Jupyter_Community_Manager/module_02/notebooks/04_Stats_and_Montecarlo.ipynb&branch=master" target="_blank"
+      <li><a href="https://nanohub.org/tools/compmech/hub/user-redirect/git-pull?repo=https%3A//github.com/cooperrc/computational-mechanics&urlpath=tree/computational-mechanics/module_02/notebooks/04_Stats_and_Montecarlo.ipynb&branch=master" target="_blank"
    class="btn btn-sm dropdown-item"
    title="Launch on JupyterHub"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -336,7 +336,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager" target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -353,7 +353,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager/issues/new?title=Issue%20on%20page%20%2Fmodule_02/notebooks/04_Stats_and_Montecarlo.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics/issues/new?title=Issue%20on%20page%20%2Fmodule_02/notebooks/04_Stats_and_Montecarlo.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -532,10 +532,10 @@ library</a> as such</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>array([0.45032965, 0.13655537, 0.42392192, 0.15342013, 0.91206206,
-       0.56993982, 0.43475457, 0.66266647, 0.45948592, 0.26950643,
-       0.67205741, 0.20152052, 0.50746108, 0.33735927, 0.5760705 ,
-       0.65496441, 0.72005326, 0.17463369, 0.97843243, 0.26911638])
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>array([0.41358488, 0.12806489, 0.03156426, 0.39170107, 0.46149669,
+       0.56560244, 0.1996829 , 0.95586414, 0.37989297, 0.15963339,
+       0.5251827 , 0.29498481, 0.09661148, 0.00538093, 0.38165996,
+       0.05539214, 0.80767693, 0.41901327, 0.52878228, 0.44026667])
 </pre></div>
 </div>
 </div>
@@ -553,7 +553,7 @@ The call to <code class="docutils literal notranslate"><span class="pre">rng.ran
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">use</span><span class="p">(</span><span class="s1">&#39;fivethirtyeight&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">use</span><span class="p">(</span><span class="s1">'fivethirtyeight'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -561,20 +561,20 @@ The call to <code class="docutils literal notranslate"><span class="pre">rng.ran
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">bins</span> <span class="o">=</span> <span class="mi">5</span><span class="p">,</span> 
-            <span class="n">color</span> <span class="o">=</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> 
-            <span class="n">histtype</span> <span class="o">=</span> <span class="s1">&#39;bar&#39;</span><span class="p">,</span> 
-            <span class="n">edgecolor</span> <span class="o">=</span> <span class="s1">&#39;w&#39;</span><span class="p">)</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="s1">'b'</span><span class="p">,</span> 
+            <span class="n">histtype</span> <span class="o">=</span> <span class="s1">'bar'</span><span class="p">,</span> 
+            <span class="n">edgecolor</span> <span class="o">=</span> <span class="s1">'w'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(array([6., 5., 3., 4., 2.]),
- array([0.13655537, 0.30493078, 0.47330619, 0.64168161, 0.81005702,
-        0.97843243]),
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(array([6., 4., 8., 0., 2.]),
+ array([0.00538093, 0.19547758, 0.38557422, 0.57567086, 0.7657675 ,
+        0.95586414]),
  &lt;BarContainer object of 5 artists&gt;)
 </pre></div>
 </div>
-<img alt="../../_images/78a803501ecdafc47d7d03d9436caf00396c6fee8cea90ac925bc8b3ab402dcc.png" src="../../_images/78a803501ecdafc47d7d03d9436caf00396c6fee8cea90ac925bc8b3ab402dcc.png" />
+<img alt="../../_images/deeaf5312d131a425e1ed2954f60dbc92b50df3673ff50f81c6f3533462a2d36.png" src="../../_images/deeaf5312d131a425e1ed2954f60dbc92b50df3673ff50f81c6f3533462a2d36.png" />
 </div>
 </div>
 <p>The pyplot function <code class="docutils literal notranslate"><span class="pre">hist</span></code> displays a histogram of these randomly generated numbers.</p>
@@ -591,7 +591,7 @@ The call to <code class="docutils literal notranslate"><span class="pre">rng.ran
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../_images/0083e2d91651e434b641b246b4157e05ecb6906fcb106ae2710101abf230fef7.png" src="../../_images/0083e2d91651e434b641b246b4157e05ecb6906fcb106ae2710101abf230fef7.png" />
+<img alt="../../_images/53266100de1177939b03ae3d4027e8118caef88e8b18c1b2c0220614b6824e7c.png" src="../../_images/53266100de1177939b03ae3d4027e8118caef88e8b18c1b2c0220614b6824e7c.png" />
 </div>
 </div>
 </section>
@@ -628,7 +628,7 @@ The call to <code class="docutils literal notranslate"><span class="pre">rng.ran
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">montecarlopi</span><span class="p">(</span><span class="n">N</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&#39;&#39;&#39;Create random x-y-coordinates to and use ratio of circle-to-square to </span>
+<span class="w">    </span><span class="sd">'''Create random x-y-coordinates to and use ratio of circle-to-square to </span>
 <span class="sd">    calculate the value of pi</span>
 <span class="sd">    i.e. Acircle/Asquare = pi/4</span>
 <span class="sd">    Arguments</span>
@@ -638,7 +638,7 @@ The call to <code class="docutils literal notranslate"><span class="pre">rng.ran
 <span class="sd">    Returns</span>
 <span class="sd">    -------</span>
 <span class="sd">    our_pi: the best prediction of pi using N points</span>
-<span class="sd">    &#39;&#39;&#39;</span>
+<span class="sd">    '''</span>
     
 
     <span class="n">x</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">random</span><span class="p">(</span><span class="n">N</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
@@ -658,9 +658,9 @@ The call to <code class="docutils literal notranslate"><span class="pre">rng.ran
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">10</span><span class="p">):</span>
     <span class="n">test_pi</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">=</span><span class="n">montecarlopi</span><span class="p">(</span><span class="mi">1000</span><span class="p">);</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;mean value for pi = </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.mean(test_pi))
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;standard deviation is </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.std(test_pi))
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;actual pi is </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.pi)
+<span class="nb">print</span><span class="p">(</span><span class="s1">'mean value for pi = </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.mean(test_pi))
+<span class="nb">print</span><span class="p">(</span><span class="s1">'standard deviation is </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.std(test_pi))
+<span class="nb">print</span><span class="p">(</span><span class="s1">'actual pi is </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.pi)
 </pre></div>
 </div>
 </div>
@@ -671,23 +671,24 @@ The call to <code class="docutils literal notranslate"><span class="pre">rng.ran
 <span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="n">test_pi</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 <span class="g g-Whitespace">      </span><span class="mi">2</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">10</span><span class="p">):</span>
 <span class="ne">----&gt; </span><span class="mi">3</span>     <span class="n">test_pi</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">=</span><span class="n">montecarlopi</span><span class="p">(</span><span class="mi">1000</span><span class="p">);</span>
-<span class="g g-Whitespace">      </span><span class="mi">5</span> <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;mean value for pi = </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.mean(test_pi))
-<span class="g g-Whitespace">      </span><span class="mi">6</span> <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;standard deviation is </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.std(test_pi))
+<span class="g g-Whitespace">      </span><span class="mi">4</span> 
+<span class="g g-Whitespace">      </span><span class="mi">5</span> <span class="nb">print</span><span class="p">(</span><span class="s1">'mean value for pi = </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.mean(test_pi))
+<span class="g g-Whitespace">      </span><span class="mi">6</span> <span class="nb">print</span><span class="p">(</span><span class="s1">'standard deviation is </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.std(test_pi))
 
 <span class="nn">Cell In[5], line 15,</span> in <span class="ni">montecarlopi</span><span class="nt">(N)</span>
-<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="k">def</span><span class="w"> </span><span class="nf">montecarlopi</span><span class="p">(</span><span class="n">N</span><span class="p">):</span>
-<span class="g g-Whitespace">      </span><span class="mi">2</span><span class="w">     </span><span class="sd">&#39;&#39;&#39;Create random x-y-coordinates to and use ratio of circle-to-square to </span>
-<span class="g g-Whitespace">      </span><span class="mi">3</span><span class="sd">     calculate the value of pi</span>
-<span class="g g-Whitespace">      </span><span class="mi">4</span><span class="sd">     i.e. Acircle/Asquare = pi/4</span>
-<span class="sd">   (...)     11     our_pi: the best prediction of pi using N points</span>
-<span class="g g-Whitespace">     </span><span class="mi">12</span><span class="sd">     &#39;&#39;&#39;</span>
-<span class="ne">---&gt; </span><span class="mi">15</span>     <span class="n">x</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">random</span><span class="p">(</span><span class="n">N</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
-<span class="g g-Whitespace">     </span><span class="mi">16</span>     <span class="n">y</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">random</span><span class="p">(</span><span class="n">N</span><span class="p">,</span><span class="mi">1</span><span class="p">);</span>
-<span class="g g-Whitespace">     </span><span class="mi">17</span>     <span class="n">R</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span><span class="o">+</span><span class="n">y</span><span class="o">**</span><span class="mi">2</span><span class="p">);</span> <span class="c1"># compute radius</span>
+<span class="g g-Whitespace">     </span><span class="mi">11</span>     <span class="n">our_pi</span><span class="p">:</span> <span class="n">the</span> <span class="n">best</span> <span class="n">prediction</span> <span class="n">of</span> <span class="n">pi</span> <span class="n">using</span> <span class="n">N</span> <span class="n">points</span>
+<span class="g g-Whitespace">     </span><span class="mi">12</span>     <span class="s1">'''</span>
+<span class="g g-Whitespace">     </span><span class="mi">13</span><span class="s1"> </span>
+<span class="g g-Whitespace">     </span><span class="mi">14</span><span class="s1"> </span>
+<span class="ne">---&gt; </span><span class="mi">15</span><span class="s1">     x = rng.random(N,1);</span>
+<span class="g g-Whitespace">     </span><span class="mi">16</span><span class="s1">     y = rng.random(N,1);</span>
+<span class="g g-Whitespace">     </span><span class="mi">17</span><span class="s1">     R=np.sqrt(x**2+y**2); # compute radius</span>
+<span class="g g-Whitespace">     </span><span class="mi">18</span><span class="s1">     num_in_circle=sum(R&lt;1);</span>
 
 <span class="nn">File numpy/random/_generator.pyx:353,</span> in <span class="ni">numpy.random._generator.Generator.random</span><span class="nt">()</span>
+<span class="ne">--&gt; </span><span class="mi">353</span><span class="s1"> 'Could not get source, probably due dynamically evaluated source code.'</span>
 
-<span class="ne">TypeError</span>: Cannot interpret &#39;1&#39; as a data type
+<span class="ne">TypeError</span>: Cannot interpret '1' as a data type
 </pre></div>
 </div>
 </div>
@@ -707,9 +708,9 @@ we did in <a class="reference internal" href="#../module_01/03-Numerical_error">
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">100</span><span class="p">):</span>
     <span class="n">test_pi</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">=</span><span class="n">montecarlopi</span><span class="p">(</span><span class="mi">1000</span><span class="p">);</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;mean value for pi = </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.mean(test_pi))
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;standard deviation is </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.std(test_pi))
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;actual pi is </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.pi)
+<span class="nb">print</span><span class="p">(</span><span class="s1">'mean value for pi = </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.mean(test_pi))
+<span class="nb">print</span><span class="p">(</span><span class="s1">'standard deviation is </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.std(test_pi))
+<span class="nb">print</span><span class="p">(</span><span class="s1">'actual pi is </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.pi)
 </pre></div>
 </div>
 </div>
@@ -724,9 +725,9 @@ we did in <a class="reference internal" href="#../module_01/03-Numerical_error">
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">10</span><span class="p">):</span>
     <span class="n">test_pi</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">=</span><span class="n">montecarlopi</span><span class="p">(</span><span class="mi">10000</span><span class="p">);</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;mean value for pi = </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.mean(test_pi))
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;standard deviation is </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.std(test_pi))
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;actual pi is </span><span class="si">%f</span><span class="s1">&#39;</span><span class="o">%</span><span class="k">np</span>.pi)
+<span class="nb">print</span><span class="p">(</span><span class="s1">'mean value for pi = </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.mean(test_pi))
+<span class="nb">print</span><span class="p">(</span><span class="s1">'standard deviation is </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.std(test_pi))
+<span class="nb">print</span><span class="p">(</span><span class="s1">'actual pi is </span><span class="si">%f</span><span class="s1">'</span><span class="o">%</span><span class="k">np</span>.pi)
 </pre></div>
 </div>
 </div>
@@ -743,8 +744,8 @@ we did in <a class="reference internal" href="#../module_01/03-Numerical_error">
     <span class="n">mupi</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">mypi</span><span class="p">)</span>
     <span class="n">error</span><span class="p">[</span><span class="n">n</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="o">-</span><span class="n">mupi</span><span class="p">)</span><span class="o">/</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">semilogy</span><span class="p">(</span><span class="n">N</span><span class="p">,</span><span class="n">error</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;N=10^n&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;relative error&#39;</span><span class="p">);</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'N=10^n'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'relative error'</span><span class="p">);</span>
 </pre></div>
 </div>
 </div>
@@ -762,7 +763,7 @@ for more information in the physics and history of the phenomenon.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">YouTubeVideo</span>
-<span class="n">YouTubeVideo</span><span class="p">(</span><span class="s1">&#39;5jBVYvHeG2c&#39;</span><span class="p">)</span>
+<span class="n">YouTubeVideo</span><span class="p">(</span><span class="s1">'5jBVYvHeG2c'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -825,9 +826,9 @@ to find the final position after each step is taken.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">r</span><span class="p">[:,</span> <span class="mi">0</span> <span class="p">],</span> <span class="n">r</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">])</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">r</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span> <span class="s1">&#39;o&#39;</span><span class="p">,</span> <span class="n">markersize</span> <span class="o">=</span> <span class="mi">10</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;x-position (um)&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;y-position (um)&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">r</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span> <span class="s1">'o'</span><span class="p">,</span> <span class="n">markersize</span> <span class="o">=</span> <span class="mi">10</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'x-position (um)'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'y-position (um)'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -852,7 +853,7 @@ steps each.</p>
     <span class="n">r_final</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="p">:]</span> <span class="o">=</span> <span class="n">r</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="p">:]</span>
 
     <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">r</span><span class="p">[:,</span> <span class="mi">0</span> <span class="p">],</span> <span class="n">r</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">],</span> <span class="n">alpha</span> <span class="o">=</span> <span class="mf">0.2</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">r_final</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">r_final</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">],</span> <span class="s1">&#39;o&#39;</span><span class="p">,</span> <span class="n">markersize</span> <span class="o">=</span> <span class="mi">10</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">r_final</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">r_final</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">],</span> <span class="s1">'o'</span><span class="p">,</span> <span class="n">markersize</span> <span class="o">=</span> <span class="mi">10</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -892,9 +893,9 @@ deviation?</p>
 
 <span class="n">Ffail</span><span class="o">=</span><span class="n">uts</span><span class="o">*</span><span class="n">wrand</span><span class="o">*</span><span class="n">hrand</span><span class="o">*</span><span class="mf">1e-3</span> <span class="c1"># force in kN</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">Ffail</span><span class="p">,</span><span class="n">bins</span><span class="o">=</span><span class="mi">20</span><span class="p">,)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;failure load (kN)&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;relative counts&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Failure load is </span><span class="si">{:.2f}</span><span class="s1">+/- </span><span class="si">{:.2f}</span><span class="s1"> kN&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">Ffail</span><span class="p">),</span><span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">Ffail</span><span class="p">)))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'failure load (kN)'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'relative counts'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'Failure load is </span><span class="si">{:.2f}</span><span class="s1">+/- </span><span class="si">{:.2f}</span><span class="s1"> kN'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">Ffail</span><span class="p">),</span><span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">Ffail</span><span class="p">)))</span>
 </pre></div>
 </div>
 </div>
@@ -918,9 +919,9 @@ the 68% confidence interval.</p>
 
 <span class="n">Ffail</span><span class="o">=</span><span class="n">uts</span><span class="o">*</span><span class="n">wrand</span><span class="o">*</span><span class="n">hrand</span><span class="o">*</span><span class="mf">1e-3</span> <span class="c1"># force in kN</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">Ffail</span><span class="p">,</span><span class="n">bins</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>
-<span class="c1">#plt.xlabel(&#39;failure load (kN)&#39;)</span>
-<span class="c1">#plt.ylabel(&#39;relative counts&#39;)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Failure load is </span><span class="si">{:.2f}</span><span class="s1">+/- </span><span class="si">{:.2f}</span><span class="s1"> kN&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">Ffail</span><span class="p">),</span><span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">Ffail</span><span class="p">)))</span>
+<span class="c1">#plt.xlabel('failure load (kN)')</span>
+<span class="c1">#plt.ylabel('relative counts')</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'Failure load is </span><span class="si">{:.2f}</span><span class="s1">+/- </span><span class="si">{:.2f}</span><span class="s1"> kN'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">Ffail</span><span class="p">),</span><span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">Ffail</span><span class="p">)))</span>
 </pre></div>
 </div>
 </div>
@@ -1014,12 +1015,12 @@ reach the critical buckling load?</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">montecarlo_buckle</span><span class="p">(</span><span class="n">E</span><span class="p">,</span><span class="n">r_mean</span><span class="p">,</span><span class="n">r_std</span><span class="p">,</span><span class="n">L</span><span class="p">,</span><span class="n">N</span><span class="o">=</span><span class="mi">100</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&#39;&#39;&#39;Generate N rods of length L with radii of r=r_mean+/-r_std</span>
+<span class="w">    </span><span class="sd">'''Generate N rods of length L with radii of r=r_mean+/-r_std</span>
 <span class="sd">    then calculate the mean and std of the buckling loads in for the</span>
 <span class="sd">    rod population holding a 1000-kg structure</span>
 <span class="sd">    Arguments</span>
 <span class="sd">    ---------</span>
-<span class="sd">    E: Young&#39;s modulus [note: keep units consistent]</span>
+<span class="sd">    E: Young's modulus [note: keep units consistent]</span>
 <span class="sd">    r_mean: mean radius of the N rods holding the structure</span>
 <span class="sd">    r_std: standard deviation of the N rods holding the structure</span>
 <span class="sd">    L: length of the rods (or the height of the structure)</span>
@@ -1028,7 +1029,7 @@ reach the critical buckling load?</p>
 <span class="sd">    -------</span>
 <span class="sd">    mean_buckle_load: mean buckling load of N rods under 1000*9.81/N-Newton load</span>
 <span class="sd">    std_buckle_load: std dev buckling load of N rods under 1000*9.81/N-Newton load</span>
-<span class="sd">    &#39;&#39;&#39;</span>
+<span class="sd">    '''</span>
     
     <span class="k">return</span> <span class="n">mean_buckle_load</span><span class="p">,</span> <span class="n">std_buckle_load</span>
 </pre></div>

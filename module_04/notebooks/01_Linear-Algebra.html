@@ -32,7 +32,7 @@
     <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
     <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
   
@@ -287,7 +287,7 @@
       
       
       
-      <li><a href="https://mybinder.org/v2/gh/cooperrc/Jupyter_Community_Manager/master?urlpath=tree/module_04/notebooks/01_Linear-Algebra.ipynb" target="_blank"
+      <li><a href="https://mybinder.org/v2/gh/cooperrc/computational-mechanics/master?urlpath=tree/module_04/notebooks/01_Linear-Algebra.ipynb" target="_blank"
    class="btn btn-sm dropdown-item"
    title="Launch on Binder"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -305,7 +305,7 @@
       
       
       
-      <li><a href="https://nanohub.org/tools/compmech/hub/user-redirect/git-pull?repo=https%3A//github.com/cooperrc/Jupyter_Community_Manager&urlpath=tree/Jupyter_Community_Manager/module_04/notebooks/01_Linear-Algebra.ipynb&branch=master" target="_blank"
+      <li><a href="https://nanohub.org/tools/compmech/hub/user-redirect/git-pull?repo=https%3A//github.com/cooperrc/computational-mechanics&urlpath=tree/computational-mechanics/module_04/notebooks/01_Linear-Algebra.ipynb&branch=master" target="_blank"
    class="btn btn-sm dropdown-item"
    title="Launch on JupyterHub"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -336,7 +336,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager" target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -353,7 +353,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager/issues/new?title=Issue%20on%20page%20%2Fmodule_04/notebooks/01_Linear-Algebra.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics/issues/new?title=Issue%20on%20page%20%2Fmodule_04/notebooks/01_Linear-Algebra.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -558,7 +558,7 @@ x_{3}\end{array}\right]=\left[\begin{array}{c}
 
 <span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="n">b</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">3</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;[</span><span class="si">{:5.1f}</span><span class="s1"> </span><span class="si">{:5.1f}</span><span class="s1"> </span><span class="si">{:5.1f}</span><span class="s1">] </span><span class="si">{}</span><span class="s1"> [</span><span class="si">{:3.1f}</span><span class="s1">] </span><span class="si">{}</span><span class="s1"> [</span><span class="si">{:5.1f}</span><span class="s1">]&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">A</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="s1">&#39;*&#39;</span><span class="p">,</span><span class="n">x</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="s1">&#39;=&#39;</span><span class="p">,</span><span class="n">b</span><span class="p">[</span><span class="n">i</span><span class="p">]))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'[</span><span class="si">{:5.1f}</span><span class="s1"> </span><span class="si">{:5.1f}</span><span class="s1"> </span><span class="si">{:5.1f}</span><span class="s1">] </span><span class="si">{}</span><span class="s1"> [</span><span class="si">{:3.1f}</span><span class="s1">] </span><span class="si">{}</span><span class="s1"> [</span><span class="si">{:5.1f}</span><span class="s1">]'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">A</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="s1">'*'</span><span class="p">,</span><span class="n">x</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="s1">'='</span><span class="p">,</span><span class="n">b</span><span class="p">[</span><span class="n">i</span><span class="p">]))</span>
 </pre></div>
 </div>
 </div>
@@ -614,9 +614,9 @@ c_{3}\end{array}\right]=\left[\begin{array}{c}
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">A</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([[</span><span class="o">-</span><span class="mi">7</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">0</span><span class="p">],[</span><span class="mi">7</span><span class="p">,</span><span class="o">-</span><span class="mi">19</span><span class="p">,</span><span class="mi">12</span><span class="p">],[</span><span class="mi">0</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="o">-</span><span class="mi">12</span><span class="p">]])</span>
 <span class="n">b</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="o">-</span><span class="mi">5</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="o">-</span><span class="mi">8</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;matrix A:</span><span class="se">\t</span><span class="s1"> vector b:&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'matrix A:</span><span class="se">\t</span><span class="s1"> vector b:'</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">3</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">A</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">,</span><span class="n">b</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">A</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">,</span><span class="n">b</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
@@ -640,7 +640,7 @@ we just want to understand the inputs and outputs</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="n">b</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;c1 = </span><span class="si">{:.2f}</span><span class="s1"> mg/m^3,</span><span class="se">\n</span><span class="s1">c2 = </span><span class="si">{:.2f}</span><span class="s1"> mg/m^3,</span><span class="se">\n</span><span class="s1">c3 = </span><span class="si">{:.2f}</span><span class="s1"> mg/mm^3&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">x</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'c1 = </span><span class="si">{:.2f}</span><span class="s1"> mg/m^3,</span><span class="se">\n</span><span class="s1">c2 = </span><span class="si">{:.2f}</span><span class="s1"> mg/m^3,</span><span class="se">\n</span><span class="s1">c3 = </span><span class="si">{:.2f}</span><span class="s1"> mg/mm^3'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">x</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -737,8 +737,8 @@ exercise, and blood pressure of an individual (five dimensions).</p>
 
 <span class="n">out</span> <span class="o">=</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">*</span><span class="n">a1</span><span class="o">+</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">*</span><span class="n">a2</span><span class="o">+</span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">*</span><span class="n">a3</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;external inputs&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;flow in at 1: </span><span class="si">{:.1f}</span><span class="s1"> g/s</span><span class="se">\n</span><span class="s1">flow in at 2: </span><span class="si">{:.1f}</span><span class="s1"> g/s</span><span class="se">\n</span><span class="s1">flow in at 3: </span><span class="si">{:.1f}</span><span class="s1"> g/s&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">out</span><span class="o">*-</span><span class="mi">1</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'external inputs'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'flow in at 1: </span><span class="si">{:.1f}</span><span class="s1"> g/s</span><span class="se">\n</span><span class="s1">flow in at 2: </span><span class="si">{:.1f}</span><span class="s1"> g/s</span><span class="se">\n</span><span class="s1">flow in at 3: </span><span class="si">{:.1f}</span><span class="s1"> g/s'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">out</span><span class="o">*-</span><span class="mi">1</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -837,9 +837,9 @@ T_{3}\end{array}\right]=\left[\begin{array}{c}
                <span class="n">mu</span><span class="o">*</span><span class="n">m3</span><span class="o">*</span><span class="n">g</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">a</span><span class="p">)</span><span class="o">-</span><span class="n">m3</span><span class="o">*</span><span class="n">g</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">a</span><span class="p">),</span>\
                <span class="o">-</span><span class="n">m4</span><span class="o">*</span><span class="n">g</span><span class="p">])</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;A2 = </span><span class="se">\t\t</span><span class="s1"> y2=&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'A2 = </span><span class="se">\t\t</span><span class="s1"> y2='</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">4</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">A2</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">,</span><span class="n">y2</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">A2</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">,</span><span class="n">y2</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
@@ -857,7 +857,7 @@ T_{3}\end{array}\right]=\left[\begin{array}{c}
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">A2</span><span class="p">,</span><span class="n">y2</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;a=</span><span class="si">{:.2f}</span><span class="s1"> m/s/s</span><span class="se">\n</span><span class="s1">T1=</span><span class="si">{:.1f}</span><span class="s1"> N</span><span class="se">\n</span><span class="s1">T2=</span><span class="si">{:.1f}</span><span class="s1"> N</span><span class="se">\n</span><span class="s1">T3=</span><span class="si">{:.1f}</span><span class="s1"> N&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">x2</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'a=</span><span class="si">{:.2f}</span><span class="s1"> m/s/s</span><span class="se">\n</span><span class="s1">T1=</span><span class="si">{:.1f}</span><span class="s1"> N</span><span class="se">\n</span><span class="s1">T2=</span><span class="si">{:.1f}</span><span class="s1"> N</span><span class="se">\n</span><span class="s1">T3=</span><span class="si">{:.1f}</span><span class="s1"> N'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">x2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -905,7 +905,7 @@ T3=13.8 N
 <span class="go">&lt;__array_function__ internals&gt; in solve(*args, **kwargs)</span>
 
 <span class="go">~/.conda/envs/work/lib/python3.9/site-packages/numpy/linalg/linalg.py in solve(a, b)</span>
-<span class="go">    392     signature = &#39;DD-&gt;D&#39; if isComplexType(t) else &#39;dd-&gt;d&#39;</span>
+<span class="go">    392     signature = 'DD-&gt;D' if isComplexType(t) else 'dd-&gt;d'</span>
 <span class="go">    393     extobj = get_linalg_error_extobj(_raise_linalgerror_singular)</span>
 <span class="go">--&gt; 394     r = gufunc(a, b, signature=signature, extobj=extobj)</span>
 <span class="go">    395 </span>
@@ -914,7 +914,7 @@ T3=13.8 N
 <span class="go">~/.conda/envs/work/lib/python3.9/site-packages/numpy/linalg/linalg.py in _raise_linalgerror_singular(err, flag)</span>
 <span class="go">     86 </span>
 <span class="go">     87 def _raise_linalgerror_singular(err, flag):</span>
-<span class="go">---&gt; 88     raise LinAlgError(&quot;Singular matrix&quot;)</span>
+<span class="go">---&gt; 88     raise LinAlgError("Singular matrix")</span>
 <span class="go">     89 </span>
 <span class="go">     90 def _raise_linalgerror_nonposdef(err, flag):</span>
 
@@ -947,9 +947,9 @@ T3=13.8 N
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="p">[</span><span class="mf">2e-16</span><span class="p">,</span><span class="mf">5e-16</span><span class="p">,</span><span class="mf">10e-16</span><span class="p">]:</span>
     <span class="n">A_ill</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([[</span><span class="mi">1</span><span class="o">+</span><span class="n">d</span><span class="p">,</span><span class="mi">1</span><span class="p">],[</span><span class="mi">2</span><span class="p">,</span><span class="mi">2</span><span class="p">]])</span>
     <span class="n">y_ill</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">3</span><span class="p">,</span><span class="mi">6</span><span class="o">+</span><span class="n">d</span><span class="p">])</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;d=&#39;</span><span class="p">,</span><span class="n">d</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'d='</span><span class="p">,</span><span class="n">d</span><span class="p">)</span>
     <span class="n">x</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">A_ill</span><span class="p">,</span><span class="n">y_ill</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;x = </span><span class="si">{:.1f}</span><span class="s1">, y = </span><span class="si">{:.1f}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">x</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'x = </span><span class="si">{:.1f}</span><span class="s1">, y = </span><span class="si">{:.1f}</span><span class="s1">'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">*</span><span class="n">x</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -966,9 +966,9 @@ x = -0.6, y = 3.6
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="si">{:e}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">cond</span><span class="p">(</span><span class="n">A_ill</span><span class="p">)))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="si">{:e}</span><span class="s1">'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">cond</span><span class="p">(</span><span class="n">A_ill</span><span class="p">)))</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="si">{:e}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">A_ill</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">]))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="si">{:e}</span><span class="s1">'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">A_ill</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">]))</span>
 </pre></div>
 </div>
 </div>
@@ -1008,7 +1008,7 @@ x = -0.6, y = 3.6
 <p>then the solution for x can have rounding errors up to <span class="math notranslate nohighlight">\(10^{c-t}\)</span></p>
 <p>The default norm using <code class="docutils literal notranslate"><span class="pre">np.linalg.norm</span></code> is the Frobenius norm, so let’s look at the error that can affect your output, <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span>.</p>
 <p>Here, you can say that the accuracy in your constants is <span class="math notranslate nohighlight">\(10^{-15}\)</span> so <span class="math notranslate nohighlight">\(t=15\)</span> and your norm for <span class="math notranslate nohighlight">\(\delta=10^{-15}\)</span> is</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="ow">in</span><span class="p">]:</span> <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="si">{:e}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">cond</span><span class="p">(</span><span class="n">A_ill</span><span class="p">)))</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="ow">in</span><span class="p">]:</span> <span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="si">{:e}</span><span class="s1">'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">cond</span><span class="p">(</span><span class="n">A_ill</span><span class="p">)))</span>
 <span class="p">[</span><span class="n">out</span><span class="p">]:</span>
     <span class="mf">3.045e+15</span>
 </pre></div>
@@ -1019,7 +1019,7 @@ x = -0.6, y = 3.6
 <p>The <strong>key idea</strong> here is that the condition of the matrix is directly related to the accuracy of your solutions.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="si">{:e}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">cond</span><span class="p">(</span><span class="n">A_ill</span><span class="p">)))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="si">{:e}</span><span class="s1">'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">cond</span><span class="p">(</span><span class="n">A_ill</span><span class="p">)))</span>
 </pre></div>
 </div>
 </div>

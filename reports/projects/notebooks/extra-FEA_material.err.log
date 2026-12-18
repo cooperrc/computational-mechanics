@@ -40,10 +40,11 @@ interact(f,s=(0,10,1));
 [31m---------------------------------------------------------------------------[39m
 [31mModuleNotFoundError[39m                       Traceback (most recent call last)
 [36mCell[39m[36m [39m[32mIn[19][39m[32m, line 2[39m
-[32m      1[39m [38;5;28;01mfrom[39;00m[38;5;250m [39m[34;01m__future__[39;00m[38;5;250m [39m[38;5;28;01mimport[39;00m print_function
-[32m----> [39m[32m2[39m [38;5;28;01mfrom[39;00m[38;5;250m [39m[34;01mipywidgets[39;00m[38;5;250m [39m[38;5;28;01mimport[39;00m interact, interactive, fixed, interact_manual
-[32m      3[39m [38;5;28;01mimport[39;00m[38;5;250m [39m[34;01mipywidgets[39;00m[38;5;250m [39m[38;5;28;01mas[39;00m[38;5;250m [39m[34;01mwidgets[39;00m
-[32m      5[39m [38;5;28;01mdef[39;00m[38;5;250m [39m[34mf[39m(s):
+[32m      1[39m [38;5;28;01mfrom[39;00m __future__ [38;5;28;01mimport[39;00m print_function
+[32m----> [39m[32m2[39m [38;5;28;01mfrom[39;00m ipywidgets [38;5;28;01mimport[39;00m interact, interactive, fixed, interact_manual
+[32m      3[39m [38;5;28;01mimport[39;00m ipywidgets [38;5;28;01mas[39;00m widgets
+[32m      4[39m 
+[32m      5[39m [38;5;28;01mdef[39;00m f(s):
 
 [31mModuleNotFoundError[39m: No module named 'ipywidgets'
 

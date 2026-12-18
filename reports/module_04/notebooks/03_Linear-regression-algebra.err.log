@@ -30,23 +30,24 @@ plt.ylabel('y')
 [31m---------------------------------------------------------------------------[39m
 [31mFileNotFoundError[39m                         Traceback (most recent call last)
 [36mCell[39m[36m [39m[32mIn[2][39m[32m, line 1[39m
-[32m----> [39m[32m1[39m xy_data = [43mnp[49m[43m.[49m[43mloadtxt[49m[43m([49m[33;43m'[39;49m[33;43m../data/xy_data.csv[39;49m[33;43m'[39;49m[43m,[49m[43mdelimiter[49m[43m=[49m[33;43m'[39;49m[33;43m,[39;49m[33;43m'[39;49m[43m)[49m
+[32m----> [39m[32m1[39m xy_data = np.loadtxt([33m'../data/xy_data.csv'[39m,delimiter=[33m','[39m)
 [32m      2[39m x=xy_data[:,[32m0[39m];
 [32m      3[39m y=xy_data[:,[32m1[39m];
+[32m      4[39m plt.plot(x,y,[33m'o'[39m)
 
 [36mFile [39m[32m~/miniconda3/envs/jupbook01/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py:1384[39m, in [36mloadtxt[39m[34m(fname, dtype, comments, delimiter, converters, skiprows, usecols, unpack, ndmin, encoding, max_rows, quotechar, like)[39m
 [32m   1381[39m [38;5;28;01mif[39;00m [38;5;28misinstance[39m(delimiter, [38;5;28mbytes[39m):
 [32m   1382[39m     delimiter = delimiter.decode([33m'[39m[33mlatin1[39m[33m'[39m)
-[32m-> [39m[32m1384[39m arr = [43m_read[49m[43m([49m[43mfname[49m[43m,[49m[43m [49m[43mdtype[49m[43m=[49m[43mdtype[49m[43m,[49m[43m [49m[43mcomment[49m[43m=[49m[43mcomment[49m[43m,[49m[43m [49m[43mdelimiter[49m[43m=[49m[43mdelimiter[49m[43m,[49m
-[32m   1385[39m [43m            [49m[43mconverters[49m[43m=[49m[43mconverters[49m[43m,[49m[43m [49m[43mskiplines[49m[43m=[49m[43mskiprows[49m[43m,[49m[43m [49m[43musecols[49m[43m=[49m[43musecols[49m[43m,[49m
-[32m   1386[39m [43m            [49m[43munpack[49m[43m=[49m[43munpack[49m[43m,[49m[43m [49m[43mndmin[49m[43m=[49m[43mndmin[49m[43m,[49m[43m [49m[43mencoding[49m[43m=[49m[43mencoding[49m[43m,[49m
-[32m   1387[39m [43m            [49m[43mmax_rows[49m[43m=[49m[43mmax_rows[49m[43m,[49m[43m [49m[43mquote[49m[43m=[49m[43mquotechar[49m[43m)[49m
+[32m-> [39m[32m1384[39m arr = [30;43m_read[39;49m[30;43m([39;49m[30;43mfname[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mdtype[39;49m[30;43m=[39;49m[30;43mdtype[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mcomment[39;49m[30;43m=[39;49m[30;43mcomment[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mdelimiter[39;49m[30;43m=[39;49m[30;43mdelimiter[39;49m[30;43m,[39;49m
+[32m   1385[39m [30;43m            [39;49m[30;43mconverters[39;49m[30;43m=[39;49m[30;43mconverters[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mskiplines[39;49m[30;43m=[39;49m[30;43mskiprows[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43musecols[39;49m[30;43m=[39;49m[30;43musecols[39;49m[30;43m,[39;49m
+[32m   1386[39m [30;43m            [39;49m[30;43munpack[39;49m[30;43m=[39;49m[30;43munpack[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mndmin[39;49m[30;43m=[39;49m[30;43mndmin[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mencoding[39;49m[30;43m=[39;49m[30;43mencoding[39;49m[30;43m,[39;49m
+[32m   1387[39m [30;43m            [39;49m[30;43mmax_rows[39;49m[30;43m=[39;49m[30;43mmax_rows[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mquote[39;49m[30;43m=[39;49m[30;43mquotechar[39;49m[30;43m)[39;49m
 [32m   1389[39m [38;5;28;01mreturn[39;00m arr
 
 [36mFile [39m[32m~/miniconda3/envs/jupbook01/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py:1011[39m, in [36m_read[39m[34m(fname, delimiter, comment, quote, imaginary_unit, usecols, skiplines, max_rows, converters, ndmin, unpack, dtype, encoding)[39m
 [32m   1009[39m     fname = os.fspath(fname)
 [32m   1010[39m [38;5;28;01mif[39;00m [38;5;28misinstance[39m(fname, [38;5;28mstr[39m):
-[32m-> [39m[32m1011[39m     fh = [43mnp[49m[43m.[49m[43mlib[49m[43m.[49m[43m_datasource[49m[43m.[49m[43mopen[49m[43m([49m[43mfname[49m[43m,[49m[43m [49m[33;43m'[39;49m[33;43mrt[39;49m[33;43m'[39;49m[43m,[49m[43m [49m[43mencoding[49m[43m=[49m[43mencoding[49m[43m)[49m
+[32m-> [39m[32m1011[39m     fh = [30;43mnp[39;49m[30;43m.[39;49m[30;43mlib[39;49m[30;43m.[39;49m[30;43m_datasource[39;49m[30;43m.[39;49m[30;43mopen[39;49m[30;43m([39;49m[30;43mfname[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43m'[39;49m[30;43mrt[39;49m[30;43m'[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mencoding[39;49m[30;43m=[39;49m[30;43mencoding[39;49m[30;43m)[39;49m
 [32m   1012[39m     [38;5;28;01mif[39;00m encoding [38;5;129;01mis[39;00m [38;5;28;01mNone[39;00m:
 [32m   1013[39m         encoding = [38;5;28mgetattr[39m(fh, [33m'[39m[33mencoding[39m[33m'[39m, [33m'[39m[33mlatin1[39m[33m'[39m)
 
@@ -57,7 +58,7 @@ plt.ylabel('y')
 [32m   (...)[39m[32m    188[39m 
 [32m    189[39m [33;03m"""[39;00m
 [32m    191[39m ds = DataSource(destpath)
-[32m--> [39m[32m192[39m [38;5;28;01mreturn[39;00m [43mds[49m[43m.[49m[43mopen[49m[43m([49m[43mpath[49m[43m,[49m[43m [49m[43mmode[49m[43m,[49m[43m [49m[43mencoding[49m[43m=[49m[43mencoding[49m[43m,[49m[43m [49m[43mnewline[49m[43m=[49m[43mnewline[49m[43m)[49m
+[32m--> [39m[32m192[39m [38;5;28;01mreturn[39;00m [30;43mds[39;49m[30;43m.[39;49m[30;43mopen[39;49m[30;43m([39;49m[30;43mpath[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mmode[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mencoding[39;49m[30;43m=[39;49m[30;43mencoding[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mnewline[39;49m[30;43m=[39;49m[30;43mnewline[39;49m[30;43m)[39;49m
 
 [36mFile [39m[32m~/miniconda3/envs/jupbook01/lib/python3.11/site-packages/numpy/lib/_datasource.py:529[39m, in [36mDataSource.open[39m[34m(self, path, mode, encoding, newline)[39m
 [32m    526[39m     [38;5;28;01mreturn[39;00m _file_openers[ext](found, mode=mode,

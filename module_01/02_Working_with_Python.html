@@ -32,7 +32,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
   
@@ -287,7 +287,7 @@
       
       
       
-      <li><a href="https://mybinder.org/v2/gh/cooperrc/Jupyter_Community_Manager/master?urlpath=tree/module_01/02_Working_with_Python.ipynb" target="_blank"
+      <li><a href="https://mybinder.org/v2/gh/cooperrc/computational-mechanics/master?urlpath=tree/module_01/02_Working_with_Python.ipynb" target="_blank"
    class="btn btn-sm dropdown-item"
    title="Launch on Binder"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -305,7 +305,7 @@
       
       
       
-      <li><a href="https://nanohub.org/tools/compmech/hub/user-redirect/git-pull?repo=https%3A//github.com/cooperrc/Jupyter_Community_Manager&urlpath=tree/Jupyter_Community_Manager/module_01/02_Working_with_Python.ipynb&branch=master" target="_blank"
+      <li><a href="https://nanohub.org/tools/compmech/hub/user-redirect/git-pull?repo=https%3A//github.com/cooperrc/computational-mechanics&urlpath=tree/computational-mechanics/module_01/02_Working_with_Python.ipynb&branch=master" target="_blank"
    class="btn btn-sm dropdown-item"
    title="Launch on JupyterHub"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -336,7 +336,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager" target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -353,7 +353,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager/issues/new?title=Issue%20on%20page%20%2Fmodule_01/02_Working_with_Python.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics/issues/new?title=Issue%20on%20page%20%2Fmodule_01/02_Working_with_Python.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -985,7 +985,7 @@ you can do more computations, like add or multiply them. For example:</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/tmp/ipykernel_70386/2664324349.py:1: RuntimeWarning: invalid value encountered in divide
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/tmp/ipykernel_192873/2664324349.py:1: RuntimeWarning: invalid value encountered in divide
   x_array / y_array
 </pre></div>
 </div>
@@ -1348,20 +1348,20 @@ with no numbers repeated.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[27, 28, 14, 88, 86, 70, 68, 66, 75, 74]
-[23, 91, 33, 95, 8, 65, 54, 0, 1, 98]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[41, 84, 29, 56, 5, 66, 38, 12, 75, 68]
+[93, 38, 37, 29, 21, 19, 3, 22, 72, 18]
 </pre></div>
 </div>
 </div>
 </div>
 <p>We need to write a <code class="docutils literal notranslate"><span class="pre">for</span></code> statement, appending the result of the
 element-wise sum into a new list you call <code class="docutils literal notranslate"><span class="pre">result_lst</span></code>.</p>
-<p>For timing, you can use the IPython “magic” <code class="docutils literal notranslate"><span class="pre">%%time</span></code>. Writing at the
-beginning of the code cell the command <code class="docutils literal notranslate"><span class="pre">%%time</span></code> will give us the time it
+<p>For timing, you can use the IPython “magic” <code class="docutils literal notranslate"><span class="pre">%%timeit</span></code>. Writing at the
+beginning of the code cell the command <code class="docutils literal notranslate"><span class="pre">%%timeit</span></code> will give us the time it
 takes to execute all the code in that cell.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%time</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%timeit</span>
 <span class="n">res_lst</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100</span><span class="p">):</span>
     <span class="n">res_lst</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">lst_1</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">+</span> <span class="n">lst_2</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
@@ -1369,8 +1369,7 @@ takes to execute all the code in that cell.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 17 μs, sys: 1 μs, total: 18 μs
-Wall time: 20 μs
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2.14 μs ± 5.25 ns per loop (mean ± std. dev. of 7 runs, 100,000 loops each)
 </pre></div>
 </div>
 </div>
@@ -1382,7 +1381,12 @@ Wall time: 20 μs
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[50, 119, 47, 183, 94, 135, 122, 66, 76, 172]
+<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
+<span class="ne">NameError</span><span class="g g-Whitespace">                                 </span>Traceback (most recent call last)
+<span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">46</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
+<span class="ne">----&gt; </span><span class="mi">1</span> <span class="nb">print</span><span class="p">(</span><span class="n">res_lst</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">10</span><span class="p">])</span>
+
+<span class="ne">NameError</span>: name &#39;res_lst&#39; is not defined
 </pre></div>
 </div>
 </div>
@@ -1415,24 +1419,12 @@ that the arrays and the lists are of the same length and type
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[57 57  2 77 81 25  1 35 13 68]
-[28 37 34 52 17 43 91  7  6 98]
-</pre></div>
 </div>
-</div>
-</div>
-<p>Now, you can use the <code class="docutils literal notranslate"><span class="pre">%%time</span></code> cell magic, again, to see how long it takes NumPy to compute the element-wise sum.</p>
+<p>Now, you can use the <code class="docutils literal notranslate"><span class="pre">%%timeit</span></code> cell magic, again, to see how long it takes NumPy to compute the element-wise sum.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%time</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%timeit</span>
 <span class="n">arr_res</span> <span class="o">=</span> <span class="n">arr_1</span> <span class="o">+</span> <span class="n">arr_2</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 19 μs, sys: 1 μs, total: 20 μs
-Wall time: 22.2 μs
 </pre></div>
 </div>
 </div>
@@ -1456,13 +1448,6 @@ Wall time: 22.2 μs
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">xarray</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">41</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">xarray</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[0.   0.05 0.1  0.15 0.2  0.25 0.3  0.35 0.4  0.45 0.5  0.55 0.6  0.65
- 0.7  0.75 0.8  0.85 0.9  0.95 1.   1.05 1.1  1.15 1.2  1.25 1.3  1.35
- 1.4  1.45 1.5  1.55 1.6  1.65 1.7  1.75 1.8  1.85 1.9  1.95 2.  ]
 </pre></div>
 </div>
 </div>
@@ -1515,12 +1500,6 @@ in the x-axis, you need to import the module <code class="docutils literal notra
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;matplotlib.legend.Legend at 0x7f9ae5837410&gt;
-</pre></div>
-</div>
-<img alt="../_images/f02431ddd06c8aa631b0c0e0314ea09868e50963143eadf4510f0625510be25a.png" src="../_images/f02431ddd06c8aa631b0c0e0314ea09868e50963143eadf4510f0625510be25a.png" />
-</div>
 </div>
 <p>To illustrate other features, you will plot the same data, but varying the colors instead of the line style. We’ll also use LaTeX syntax to write formulas in the labels. If you want to know more about LaTeX syntax, there is a <a class="reference external" href="https://users.dickinson.edu/~richesod/latex/latexcheatsheet.pdf">quick guide to LaTeX</a> available online.</p>
 <p>Adding a semicolon (<code class="docutils literal notranslate"><span class="pre">';'</span></code>) to the last line in the plotting code block prevents that ugly output, like <code class="docutils literal notranslate"><span class="pre">&lt;matplotlib.legend.Legend</span> <span class="pre">at</span> <span class="pre">0x7f8c83cc7898&gt;</span></code>. Try it.</p>
@@ -1536,9 +1515,6 @@ in the x-axis, you need to import the module <code class="docutils literal notra
 <span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">loc</span><span class="o">=</span><span class="s1">&#39;best&#39;</span><span class="p">);</span> 
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="../_images/4fde4a833184812f94c9d891b87deaa0d8019fec636bbcb925b938bfe718436b.png" src="../_images/4fde4a833184812f94c9d891b87deaa0d8019fec636bbcb925b938bfe718436b.png" />
 </div>
 </div>
 <p>That’s very nice! By now, you are probably imagining all the great stuff
@@ -1559,7 +1535,7 @@ but you will keep learning about the power of <strong>Matplotlib</strong> in the
 <li><p>How to import libraries</p></li>
 <li><p>Multidimensional arrays using NumPy</p></li>
 <li><p>Accessing values and slicing in NumPy arrays</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">%%time</span></code> magic to time cell execution.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">%%timeit</span></code> magic to time cell execution.</p></li>
 <li><p>Performance comparison: lists vs NumPy arrays</p></li>
 <li><p>Basic plotting with <code class="docutils literal notranslate"><span class="pre">pyplot</span></code>.</p></li>
 </ul>

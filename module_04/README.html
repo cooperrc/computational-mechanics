@@ -32,7 +32,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
   
@@ -287,7 +287,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager" target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -304,7 +304,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager/issues/new?title=Issue%20on%20page%20%2Fmodule_04/README.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics/issues/new?title=Issue%20on%20page%20%2Fmodule_04/README.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -453,8 +453,8 @@ large systems of equations into manageable engineering solutions.</p>
 <section id="linear-algebra">
 <h2><a class="reference internal" href="01_Linear-Algebra.html"><span class="std std-doc">01_Linear-Algebra</span></a><a class="headerlink" href="#linear-algebra" title="Link to this heading">#</a></h2>
 <ul class="simple">
-<li><p>How to solve a linear algebra problem with <code class="docutils literal notranslate"><span class="pre">np.linalg.solve</span></code></p></li>
-<li><p>Creating a linear system of equations</p></li>
+<li><p>Demonstrate linear algebra solutions with <code class="docutils literal notranslate"><span class="pre">np.linalg.solve</span></code></p></li>
+<li><p>Create a linear system of equations</p></li>
 <li><p>Identify constants in a linear system <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> and <span class="math notranslate nohighlight">\(\mathbf{b}\)</span></p></li>
 <li><p>Identify unknown variables in a linear system <span class="math notranslate nohighlight">\(\mathbf{x}\)</span></p></li>
 <li><p>Identify a <strong>singular</strong> or <strong>ill-conditioned</strong> matrix</p></li>
@@ -465,25 +465,23 @@ large systems of equations into manageable engineering solutions.</p>
 <section id="gauss-elimination">
 <h2><a class="reference internal" href="02_Gauss_elimination.html"><span class="std std-doc">02_Gauss_elimination</span></a><a class="headerlink" href="#gauss-elimination" title="Link to this heading">#</a></h2>
 <ul class="simple">
-<li><p>Graph 2D and 3D linear algebra problems to identify a solution (intersections</p></li>
-<li><p>of lines and planes)</p></li>
-<li><p>How to solve a linear algebra problem using <strong>Gaussian elimination</strong> (<code class="docutils literal notranslate"><span class="pre">GaussNaive</span></code>)</p></li>
-<li><p>Store a matrix with an efficient structure <strong>LU decomposition</strong> where  <span class="math notranslate nohighlight">\(\mathbf{A=LU}\)</span></p></li>
+<li><p>Examine  <strong>Gaussian elimination</strong> in (<code class="docutils literal notranslate"><span class="pre">GaussNaive</span></code>)</p></li>
+<li><p>Demonstrate efficient <strong>LU decomposition</strong> where  <span class="math notranslate nohighlight">\(\mathbf{A=LU}\)</span></p></li>
 <li><p>Solve for <span class="math notranslate nohighlight">\(\mathbf{x}\)</span> using forward and backward substitution (<code class="docutils literal notranslate"><span class="pre">solveLU</span></code>)</p></li>
 <li><p>Create the <strong>LU Decomposition</strong> using the Naive Gaussian elimination process (<code class="docutils literal notranslate"><span class="pre">LUNaive</span></code>)</p></li>
-<li><p>Why partial <strong>pivoting</strong> is necessary in solving linear algebra problems</p></li>
-<li><p>How to use the existing <code class="docutils literal notranslate"><span class="pre">scipy.linalg.lu</span></code> to create the <strong>PLU decomposition</strong></p></li>
-<li><p>How to use the <strong>PLU</strong> efficient structure to solve our linear algebra problem (<code class="docutils literal notranslate"><span class="pre">solveLU</span></code>)</p></li>
+<li><p>Explain partial <strong>pivoting</strong> for solving linear algebra problems</p></li>
+<li><p>Demosntrate <code class="docutils literal notranslate"><span class="pre">scipy.linalg.lu</span></code> to create the <strong>PLU decomposition</strong></p></li>
+<li><p>Explain <strong>PLU</strong> structure to solve linear algebra problems (<code class="docutils literal notranslate"><span class="pre">solveLU</span></code>)</p></li>
 </ul>
 </section>
 <section id="linear-regression-algebra">
 <h2><a class="reference internal" href="03_Linear-regression-algebra.html"><span class="std std-doc">03_Linear-regression-algebra</span></a><a class="headerlink" href="#linear-regression-algebra" title="Link to this heading">#</a></h2>
 <ul class="simple">
-<li><p>How to use the <em>general least squares regression</em> method for almost any function</p></li>
-<li><p>How to calculate the coefficient of determination and correlation coefficient for a general least squares regression, <span class="math notranslate nohighlight">\(r^2~ and~ r\)</span></p></li>
-<li><p>Why we need to avoid <strong>overfitting</strong></p></li>
-<li><p>How to construct general least squares regression using the dependent and independent data to form <span class="math notranslate nohighlight">\(\mathbf{y}=\mathbf{Za}\)</span>.</p></li>
-<li><p>How to construct a piecewise linear regression</p></li>
+<li><p>Evaluate the <em>general least squares regression</em> method for almost any function</p></li>
+<li><p>Calculate the coefficient of determination and correlation coefficient for a general least squares regression, <span class="math notranslate nohighlight">\(r^2~ and~ r\)</span></p></li>
+<li><p>Explain and avoid <strong>overfitting</strong></p></li>
+<li><p>Construct general least squares regression using the dependent and independent data to form <span class="math notranslate nohighlight">\(\mathbf{y}=\mathbf{Za}\)</span>.</p></li>
+<li><p>Demonstrate piecewise linear regression</p></li>
 </ul>
 </section>
 <section id="hw-04">

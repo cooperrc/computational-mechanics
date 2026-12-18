@@ -32,23 +32,24 @@ print('actual pi is %f'%np.pi)
 [31mTypeError[39m                                 Traceback (most recent call last)
 [36mCell[39m[36m [39m[32mIn[6][39m[32m, line 3[39m
 [32m      1[39m test_pi=np.zeros([32m10[39m)
-[32m      2[39m [38;5;28;01mfor[39;00m i [38;5;129;01min[39;00m [38;5;28mrange[39m([32m0[39m,[32m10[39m):
-[32m----> [39m[32m3[39m     test_pi[i]=[43mmontecarlopi[49m[43m([49m[32;43m1000[39;49m[43m)[49m;
-[32m      5[39m [38;5;28mprint[39m([33m'[39m[33mmean value for pi = [39m[38;5;132;01m%f[39;00m[33m'[39m%np.mean(test_pi))
-[32m      6[39m [38;5;28mprint[39m([33m'[39m[33mstandard deviation is [39m[38;5;132;01m%f[39;00m[33m'[39m%np.std(test_pi))
+[32m      2[39m [38;5;28;01mfor[39;00m i [38;5;28;01min[39;00m range([32m0[39m,[32m10[39m):
+[32m----> [39m[32m3[39m     test_pi[i]=montecarlopi([32m1000[39m);
+[32m      4[39m 
+[32m      5[39m print([33m'mean value for pi = %f'[39m%np.mean(test_pi))
+[32m      6[39m print([33m'standard deviation is %f'[39m%np.std(test_pi))
 
 [36mCell[39m[36m [39m[32mIn[5][39m[32m, line 15[39m, in [36mmontecarlopi[39m[34m(N)[39m
-[32m      1[39m [38;5;28;01mdef[39;00m[38;5;250m [39m[34mmontecarlopi[39m(N):
-[32m      2[39m [38;5;250m    [39m[33;03m'''Create random x-y-coordinates to and use ratio of circle-to-square to [39;00m
-[32m      3[39m [33;03m    calculate the value of pi[39;00m
-[32m      4[39m [33;03m    i.e. Acircle/Asquare = pi/4[39;00m
-[32m   (...)[39m[32m     11[39m [33;03m    our_pi: the best prediction of pi using N points[39;00m
-[32m     12[39m [33;03m    '''[39;00m
-[32m---> [39m[32m15[39m     x = [43mrng[49m[43m.[49m[43mrandom[49m[43m([49m[43mN[49m[43m,[49m[32;43m1[39;49m[43m)[49m;
+[32m     11[39m     our_pi: the best prediction of pi using N points
+[32m     12[39m     '''
+[32m     13[39m 
+[32m     14[39m 
+[32m---> [39m[32m15[39m     x = rng.random(N,[32m1[39m);
 [32m     16[39m     y = rng.random(N,[32m1[39m);
 [32m     17[39m     R=np.sqrt(x**[32m2[39m+y**[32m2[39m); [38;5;66;03m# compute radius[39;00m
+[32m     18[39m     num_in_circle=sum(R<[32m1[39m);
 
 [36mFile [39m[32mnumpy/random/_generator.pyx:353[39m, in [36mnumpy.random._generator.Generator.random[39m[34m()[39m
+[32m--> [39m[32m353[39m [33m'Could not get source, probably due dynamically evaluated source code.'[39m
 
 [31mTypeError[39m: Cannot interpret '1' as a data type
 

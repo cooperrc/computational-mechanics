@@ -32,7 +32,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
   
@@ -287,7 +287,7 @@
       
       
       
-      <li><a href="https://mybinder.org/v2/gh/cooperrc/Jupyter_Community_Manager/master?urlpath=tree/module_01/HW_01.ipynb" target="_blank"
+      <li><a href="https://mybinder.org/v2/gh/cooperrc/computational-mechanics/master?urlpath=tree/module_01/HW_01.ipynb" target="_blank"
    class="btn btn-sm dropdown-item"
    title="Launch on Binder"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -305,7 +305,7 @@
       
       
       
-      <li><a href="https://nanohub.org/tools/compmech/hub/user-redirect/git-pull?repo=https%3A//github.com/cooperrc/Jupyter_Community_Manager&urlpath=tree/Jupyter_Community_Manager/module_01/HW_01.ipynb&branch=master" target="_blank"
+      <li><a href="https://nanohub.org/tools/compmech/hub/user-redirect/git-pull?repo=https%3A//github.com/cooperrc/computational-mechanics&urlpath=tree/computational-mechanics/module_01/HW_01.ipynb&branch=master" target="_blank"
    class="btn btn-sm dropdown-item"
    title="Launch on JupyterHub"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -336,7 +336,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager" target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -353,7 +353,7 @@
       
       
       
-      <li><a href="https://github.com/cooperrc/Jupyter_Community_Manager/issues/new?title=Issue%20on%20page%20%2Fmodule_01/HW_01.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/cooperrc/computational-mechanics/issues/new?title=Issue%20on%20page%20%2Fmodule_01/HW_01.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -504,7 +504,7 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">use</span><span class="p">(</span><span class="s1">&#39;fivethirtyeight&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">use</span><span class="p">(</span><span class="s1">'fivethirtyeight'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -521,254 +521,79 @@ document.write(`
 <p>c. What is the result of the following logical operation, <code class="docutils literal notranslate"><span class="pre">volume&gt;1000</span></code> (in inches^3)</p>
 </li>
 </ol>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">L</span> <span class="o">=</span> <span class="mf">12.5</span>
-<span class="n">W</span> <span class="o">=</span> <span class="mi">11</span>
-<span class="n">H</span> <span class="o">=</span> <span class="mi">14</span>
-<span class="n">V</span> <span class="o">=</span> <span class="n">L</span><span class="o">*</span><span class="n">W</span><span class="o">*</span><span class="n">H</span>
-<span class="n">weight</span> <span class="o">=</span> <span class="mi">31</span>
-<span class="n">mass</span> <span class="o">=</span> <span class="mi">31</span><span class="o">/</span><span class="mf">32.2</span> <span class="c1"># slugs</span>
-<span class="n">density</span> <span class="o">=</span> <span class="n">mass</span><span class="o">/</span><span class="n">V</span>
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;volume is </span><span class="si">{:1.0f}</span><span class="s1"> in^3&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">V</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;density is </span><span class="si">{:1.5f}</span><span class="s1"> slugs/in^3&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">density</span><span class="p">))</span>
-
-<span class="n">V</span> <span class="o">&gt;</span> <span class="mi">1000</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>volume is 1925 in^3
-density is 0.00050 slugs/in^3
-</pre></div>
-</div>
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>True
-</pre></div>
-</div>
-</div>
-</div>
-<ol class="arabic" start="2">
-<li><p>Use the variables given below, <code class="docutils literal notranslate"><span class="pre">str1</span></code> and <code class="docutils literal notranslate"><span class="pre">str2</span></code>, and check the following</p>
-<p>a. <code class="docutils literal notranslate"><span class="pre">str1&lt;str2</span></code></p>
-<p>b. <code class="docutils literal notranslate"><span class="pre">str1==str2</span></code></p>
-<p>c. <code class="docutils literal notranslate"><span class="pre">str1&gt;str2</span></code></p>
-<p>d. How could you force (b) to be true? <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html?highlight=str.lower#str.lower">Hint</a> or <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html?highlight=str.lower#str.upper">Hint</a></p>
-</li>
+<ol class="arabic simple" start="2">
+<li><p>Bart Simpson is in trouble again. Help him write out his punishment from Principal Skinner.</p></li>
 </ol>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">str1</span> <span class="o">=</span> <span class="s1">&#39;Python&#39;</span>
-<span class="n">str2</span> <span class="o">=</span> <span class="s1">&#39;python&#39;</span>
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">str1</span> <span class="o">&lt;</span> <span class="n">str2</span> 
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>True
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">len</span><span class="p">(</span><span class="n">str1</span><span class="p">)</span> <span class="o">==</span> <span class="nb">len</span><span class="p">(</span><span class="n">str2</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>True
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">str1</span> <span class="o">&gt;</span> <span class="n">str2</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>False
-</pre></div>
-</div>
-</div>
-</div>
+<p><code class="docutils literal notranslate"><span class="pre">I</span> <span class="pre">will</span> <span class="pre">not</span> <span class="pre">sell</span> <span class="pre">Principal</span> <span class="pre">Skinner's</span> <span class="pre">personal</span> <span class="pre">information</span> <span class="pre">to</span> <span class="pre">___</span></code></p>
+<p>where the <code class="docutils literal notranslate"><span class="pre">___</span></code> has to be written 6 times for <code class="docutils literal notranslate"><span class="pre">OpenAI</span></code>, <code class="docutils literal notranslate"><span class="pre">Google</span></code>, and <code class="docutils literal notranslate"><span class="pre">Anthropic</span></code>.</p>
+<p><em>Make sure you use one line per <code class="docutils literal notranslate"><span class="pre">I</span> <span class="pre">will</span> <span class="pre">not...</span></code> line otherwise Bart will be reorganzing output all night</em></p>
 <ol class="arabic simple" start="3">
 <li><p>The following code has an error, fix the error so that the correct result is returned:</p></li>
 </ol>
-<p><code class="docutils literal notranslate"><span class="pre">y</span> <span class="pre">is</span> <span class="pre">20</span> <span class="pre">and</span> <span class="pre">x</span> <span class="pre">is</span> <span class="pre">less</span> <span class="pre">than</span> <span class="pre">y</span></code></p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">x</span><span class="o">=</span><span class="s2">&quot;1&quot;</span>
-<span class="n">y</span><span class="o">=</span><span class="mi">20</span>
-
-<span class="k">if</span> <span class="n">x</span><span class="o">&lt;</span><span class="n">y</span> <span class="ow">and</span> <span class="n">y</span><span class="o">==</span><span class="mi">20</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;y is 20 and x is less than y&#39;</span><span class="p">)</span>
-<span class="k">else</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;x is not less than y&#39;</span><span class="p">)</span>
+<p><code class="docutils literal notranslate"><span class="pre">True,</span> <span class="pre">True,</span> <span class="pre">True</span></code></p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">one</span> <span class="o">=</span> <span class="s1">'one'</span>
+<span class="n">two</span> <span class="o">=</span> <span class="s1">'two'</span>
+<span class="n">three</span> <span class="o">==</span> <span class="mi">3</span>
+<span class="nb">print</span><span class="p">(</span>
+<span class="nb">len</span><span class="p">(</span><span class="n">one</span><span class="p">)</span> <span class="o">==</span> <span class="nb">len</span><span class="p">(</span><span class="n">two</span><span class="p">),</span>
+<span class="nb">len</span><span class="p">(</span><span class="n">three</span><span class="p">)</span> <span class="o">&gt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">two</span><span class="p">),</span>
+<span class="nb">len</span><span class="p">(</span><span class="n">three</span><span class="p">)</span> <span class="o">&gt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">one</span><span class="p">))</span>
 </pre></div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span><span class="o">=</span><span class="s2">&quot;1&quot;</span>
-<span class="n">y</span><span class="o">=</span><span class="mi">20</span>
-
-<span class="k">if</span> <span class="nb">int</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">&lt;</span><span class="n">y</span> <span class="ow">and</span> <span class="n">y</span><span class="o">==</span><span class="mi">20</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;y is 20 and x is less than y&#39;</span><span class="p">)</span>
-<span class="k">else</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;x is not less than y&#39;</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>y is 20 and x is less than y
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">int</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1
-</pre></div>
-</div>
-</div>
-</div>
-<ol class="arabic" start="4">
-<li><p>There is a commonly-used programming question that asks interviewees
-to build a <a class="reference external" href="https://en.wikipedia.org/wiki/Fizz_buzz">fizz-buzz</a> result.</p>
-<p>Here, you will build a similar program, but use the numbers from the
-class, <strong>3255:</strong> <span class="math notranslate nohighlight">\(3,~2,~5\rightarrow\)</span> “computational”, “mechanics”,
-“rocks!”. You should print out a list of numbers, if the number is
-divisible by 3, replace the 3 with “computational”. If the number is
-divisible by 2, replace with “mechanics”. If the number is divisible
-by 5, replace the number with “rocks!”. If the number is divisible by
-a combination, then add both words e.g. 6 is divisible by 3 and 2, so
-you would print out “computational mechanics”.</p>
-<p>Here are the first 20 outputs your program should print,</p>
-</li>
-</ol>
-<div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head"><p>index</p></th>
-<th class="head"><p>printed output</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>0</p></td>
-<td><p>Computational Mechanics Rocks!</p></td>
-</tr>
-<tr class="row-odd"><td><p>1</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="row-even"><td><p>2</p></td>
-<td><p>Mechanics</p></td>
-</tr>
-<tr class="row-odd"><td><p>3</p></td>
-<td><p>Computational</p></td>
-</tr>
-<tr class="row-even"><td><p>4</p></td>
-<td><p>Mechanics</p></td>
-</tr>
-<tr class="row-odd"><td><p>5</p></td>
-<td><p>Rocks!</p></td>
-</tr>
-<tr class="row-even"><td><p>6</p></td>
-<td><p>Computational Mechanics</p></td>
-</tr>
-<tr class="row-odd"><td><p>7</p></td>
-<td><p>7</p></td>
-</tr>
-<tr class="row-even"><td><p>8</p></td>
-<td><p>Mechanics</p></td>
-</tr>
-<tr class="row-odd"><td><p>9</p></td>
-<td><p>Computational</p></td>
-</tr>
-<tr class="row-even"><td><p>10</p></td>
-<td><p>Mechanics Rocks!</p></td>
-</tr>
-<tr class="row-odd"><td><p>11</p></td>
-<td><p>11</p></td>
-</tr>
-<tr class="row-even"><td><p>12</p></td>
-<td><p>Computational Mechanics</p></td>
-</tr>
-<tr class="row-odd"><td><p>13</p></td>
-<td><p>13</p></td>
-</tr>
-<tr class="row-even"><td><p>14</p></td>
-<td><p>Mechanics</p></td>
-</tr>
-<tr class="row-odd"><td><p>15</p></td>
-<td><p>Computational Rocks!</p></td>
-</tr>
-<tr class="row-even"><td><p>16</p></td>
-<td><p>Mechanics</p></td>
-</tr>
-<tr class="row-odd"><td><p>17</p></td>
-<td><p>17</p></td>
-</tr>
-<tr class="row-even"><td><p>18</p></td>
-<td><p>Computational Mechanics</p></td>
-</tr>
-<tr class="row-odd"><td><p>19</p></td>
-<td><p>19</p></td>
-</tr>
-</tbody>
-</table>
 </div>
 </section>
 <section id="problems-part-2">
 <h2>Problems <a class="reference internal" href="02_Working_with_Python.html"><span class="std std-doc">Part 2</span></a><a class="headerlink" href="#problems-part-2" title="Link to this heading">#</a></h2>
-<ol class="arabic">
-<li><p>Create a function called <code class="docutils literal notranslate"><span class="pre">sincos(x)</span></code> that returns two arrays, <code class="docutils literal notranslate"><span class="pre">sinx</span></code> and <code class="docutils literal notranslate"><span class="pre">cosx</span></code> that return the sine and cosine of the input array, <code class="docutils literal notranslate"><span class="pre">x</span></code>.</p>
-<p>a. Document your function with a help file in <code class="docutils literal notranslate"><span class="pre">'''help'''</span></code></p>
-<p>b. Use your function to plot sin(x) and cos(x) for x=<span class="math notranslate nohighlight">\(0..2\pi\)</span></p>
+<ol class="arabic simple">
+<li><p><a class="reference external" href="https://en.wikipedia.org/wiki/Palindromic_number">Palindromic Numbers</a> are the same number read forward or backward e.g.</p>
+<ul class="simple">
+<li><p>121 <span class="math notranslate nohighlight">\(\rightarrow\)</span> 121 <span class="math notranslate nohighlight">\(\checkmark\)</span></p></li>
+<li><p>13 <span class="math notranslate nohighlight">\(\rightarrow\)</span> 31 <span class="math notranslate nohighlight">\(\times\)</span></p></li>
+<li><p>22 <span class="math notranslate nohighlight">\(\rightarrow\)</span> 22 <span class="math notranslate nohighlight">\(\checkmark\)</span></p></li>
+</ul>
 </li>
 </ol>
-<ol class="arabic simple" start="2">
-<li><p>Use a for-loop to create a variable called <code class="docutils literal notranslate"><span class="pre">A_99</span></code>, where every element is the product
-of the two indices from 0 to 9 e.g. A_99[3,2]=6 and A_99[4,4]=16.</p></li>
-</ol>
-<p>a. Calculate the mean and standard deviation of <code class="docutils literal notranslate"><span class="pre">A_99</span></code></p>
-<p>b. time your script that creates <code class="docutils literal notranslate"><span class="pre">A_99</span></code> takes its mean and standard deviation using <code class="docutils literal notranslate"><span class="pre">%%timeit</span></code></p>
-<ol class="arabic simple" start="3">
-<li><p>Use the two arrays, X and Y, given below to create A_99 using numpy array math rather than a for-loop.</p></li>
-</ol>
+<p>Build a palindromic number checker function <code class="docutils literal notranslate"><span class="pre">check_palindromic</span></code>. <em>Note: be sure to add a docstring to describe what the function needs and returns</em>.</p>
+<p>Count the number of palindromic numbers:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>a. less than 102
+b. less than 1002
+</pre></div>
+</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">meshgrid</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">10</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">10</span><span class="p">))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">check_palindromic</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+
+    <span class="c1"># your work here, remember to update the return statement</span>
+    <span class="k">return</span> <span class="mi">0</span>
 </pre></div>
 </div>
 </div>
 </div>
-<p>b. Calculate the mean and standard deviation of <code class="docutils literal notranslate"><span class="pre">A_99</span></code></p>
-<p>c. time your script that creates <code class="docutils literal notranslate"><span class="pre">A_99</span></code> takes its mean and standard deviation using <code class="docutils literal notranslate"><span class="pre">%%timeit</span></code></p>
-<p>d. create a filled contour plot of X, Y, A_99 <a class="reference external" href="https://matplotlib.org/3.1.1/api/_as_gen/matplotlib.pyplot.contourf.html">contourf plot documentation</a></p>
+<ol class="arabic simple" start="2">
+<li><p>Another set of functions that help build arrays is <code class="docutils literal notranslate"><span class="pre">np.block</span></code>, <code class="docutils literal notranslate"><span class="pre">np.vstack</span></code>, and <code class="docutils literal notranslate"><span class="pre">np.hstack</span></code>. In this problem, compare the creation of an array, <code class="docutils literal notranslate"><span class="pre">Z</span></code>, and variable, <code class="docutils literal notranslate"><span class="pre">f</span></code>, using two methods:</p>
+<ol class="arabic simple">
+<li><p>for-loops</p></li>
+<li><p>array-creation (<code class="docutils literal notranslate"><span class="pre">block</span></code>, <code class="docutils literal notranslate"><span class="pre">vstack</span></code>, or <code class="docutils literal notranslate"><span class="pre">hstack</span></code>)</p></li>
+</ol>
+</li>
+</ol>
+<p>The array, <code class="docutils literal notranslate"><span class="pre">Z</span></code>, is defined as such
+<span class="math notranslate nohighlight">\(Z = \left[\begin{array}~x_0^3 &amp; x_0^2 &amp; x_0^1 &amp; x_0^0\\
+x_1^3 &amp; x_1^2 &amp; x_1^1 &amp; x_1^0\\
+... &amp; ... &amp; ... &amp; ...\end{array}\right]\)</span></p>
+<p>and <code class="docutils literal notranslate"><span class="pre">f</span></code> is defined in two ways:</p>
+<p>(a) <span class="math notranslate nohighlight">\(f(x) = x^3 - 75x^2+1650x^1-10,000\)</span></p>
+<p>and</p>
+<p>(b) <span class="math notranslate nohighlight">\(f(x) = \left[1,~-75,~1650,~-10,000\right]&#64;Z\)</span></p>
+<p>Create <code class="docutils literal notranslate"><span class="pre">f</span></code> with (a)-for loops and with (b)-arrays. Plot both polynomials to show they are the same. Which method was faster? <em>use the <code class="docutils literal notranslate"><span class="pre">%%timeit</span></code> function</em></p>
 <ol class="arabic simple" start="4">
 <li><p>The following linear interpolation function has an error. It is supposed to return y(x) given the the two points <span class="math notranslate nohighlight">\(p_1=[x_1,~y_1]\)</span> and <span class="math notranslate nohighlight">\(p_2=[x_2,~y_2]\)</span>. Currently, it just returns and error.</p></li>
 </ol>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">linInterp</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">p1</span><span class="p">,</span><span class="n">p2</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&#39;&#39;&#39;linear interplation function</span>
+<span class="w">    </span><span class="sd">'''linear interplation function</span>
 <span class="sd">    return y(x) given the two endpoints </span>
 <span class="sd">    p1=np.array([x1,y1])</span>
 <span class="sd">    and</span>
-<span class="sd">    p2=np.array([x2,y2])&#39;&#39;&#39;</span>
+<span class="sd">    p2=np.array([x2,y2])'''</span>
     <span class="n">slope</span> <span class="o">=</span> <span class="p">(</span><span class="n">p2</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">-</span><span class="n">p1</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span><span class="o">/</span><span class="p">(</span><span class="n">p2</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">-</span><span class="n">p1</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
     
     <span class="k">return</span> <span class="n">p1</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">+</span><span class="n">slope</span><span class="o">*</span><span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">p1</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
@@ -783,62 +608,47 @@ models assumes that the rate of change of the population p is proportional to th
 </ol>
 <p><span class="math notranslate nohighlight">\(\frac{dp}{dt} = k_g p\)</span></p>
 <p>where <span class="math notranslate nohighlight">\(t\)</span> is time in years, and <span class="math notranslate nohighlight">\(k_g\)</span> is growth rate in [1/years].</p>
-<p>The world population has been increasing dramatically, let’s make a prediction based upon the <a class="reference external" href="https://worldpopulationhistory.org/map/2020/mercator/1/0/25/">following data</a> saved in <a class="reference download internal" download="" href="../_downloads/a73eb1e00dfa3c3ea08a26799443b97f/world_population_1900-2020.csv"><span class="xref download myst">world_population_1900-2020.csv</span></a>:</p>
-<div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head"><p>year</p></th>
-<th class="head"><p>world population</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>1900</p></td>
-<td><p>1,578,000,000</p></td>
-</tr>
-<tr class="row-odd"><td><p>1950</p></td>
-<td><p>2,526,000,000</p></td>
-</tr>
-<tr class="row-even"><td><p>2000</p></td>
-<td><p>6,127,000,000</p></td>
-</tr>
-<tr class="row-odd"><td><p>2020</p></td>
-<td><p>7,795,482,000</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<p>a. Use a growth rate of <span class="math notranslate nohighlight">\(k_g=0.013\)</span> [1/years] and compare the analytical solution (use initial condition p(1900) = 1578000000) to the Euler integration for time steps of 20 years from 1900 to 2020 (Hint: use method (1)- plot the two solutions together with the given data)</p>
+<p>The world population has been increasing dramatically, let’s make a prediction based upon the <a class="reference external" href="https://en.wikipedia.org/wiki/World_population#Past_population">population growth data</a> saved in <a class="reference internal" href="#../data/world_population_1900-2020.csv"><span class="xref myst">world_population_1900-2020.csv</span></a>:</p>
+<p>a. Use a growth rate of <code class="docutils literal notranslate"><span class="pre">k_g</span></code> [1/years] and compare the analytical solution (Hint: use method (1)- plot the two solutions together with the given data)</p>
 <p>b. Discussion question: If you decrease the time steps further and the solution converges, will it converge to the actual world population? Why or why not?</p>
 <p><strong>Note: We have used a new function <code class="docutils literal notranslate"><span class="pre">np.loadtxt</span></code> here. Use the <code class="docutils literal notranslate"><span class="pre">help</span></code> or <code class="docutils literal notranslate"><span class="pre">?</span></code> to learn about what this function does and how the arguments can change the output. In the next module, we will go into more details on how to load data, plot data, and present trends.</strong></p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<span class="n">year</span><span class="p">,</span> <span class="n">pop</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="s1">&#39;../data/world_population_1900-2020.csv&#39;</span><span class="p">,</span><span class="n">skiprows</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span><span class="n">delimiter</span><span class="o">=</span><span class="s1">&#39;,&#39;</span><span class="p">,</span><span class="n">unpack</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;years=&#39;</span><span class="p">,</span><span class="n">year</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;population =&#39;</span><span class="p">,</span> <span class="n">pop</span><span class="p">)</span>
+<span class="n">year</span><span class="p">,</span> <span class="n">pop</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="s1">'../data/world_population.csv'</span><span class="p">,</span>
+                       <span class="n">skiprows</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+                       <span class="n">delimiter</span><span class="o">=</span><span class="s1">','</span><span class="p">,</span>
+                       <span class="n">unpack</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'years='</span><span class="p">,</span><span class="n">year</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'population ='</span><span class="p">,</span> <span class="n">pop</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>years= [1900. 1950. 2000. 2020.]
-population = [1.578000e+09 2.526000e+09 6.127000e+09 7.795482e+09]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>years= [1900. 1910. 1920. 1930. 1940. 1950. 1960. 1970. 1974. 1980. 1987. 1990.
+ 2000. 2005. 2010. 2015. 2020. 2025.]
+population = [1650. 1750. 1860. 2070. 2300. 2400. 3020. 3700. 4000. 4430. 5000. 5260.
+ 6127. 6520. 6930. 7349. 7887. 8232.]
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;average population changes 1900-1950, 1950-2000, 2000-2020&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">pop</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">-</span> <span class="n">pop</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span><span class="o">/</span><span class="p">(</span><span class="n">year</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">-</span> <span class="n">year</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">]))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;average growth of 1900 - 2020&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">((</span><span class="n">pop</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">-</span> <span class="n">pop</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span><span class="o">/</span><span class="p">(</span><span class="n">year</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">-</span> <span class="n">year</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">])))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'average population changes (millions/yr)'</span><span class="p">)</span>
+<span class="n">dpdt</span> <span class="o">=</span> <span class="p">(</span><span class="n">pop</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">-</span> <span class="n">pop</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span><span class="o">/</span><span class="p">(</span><span class="n">year</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">-</span> <span class="n">year</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">dpdt</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'average growth rate (1/yr)'</span><span class="p">)</span>
+<span class="n">k_g</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">dpdt</span><span class="o">/</span><span class="n">pop</span><span class="p">[</span><span class="mi">1</span><span class="p">:])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">k_g</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>average population changes 1900-1950, 1950-2000, 2000-2020
-[18960000. 72020000. 83424100.]
-average growth of 1900 - 2020
-58134700.0
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>average population changes (millions/yr)
+60.438935574229696
+average growth rate (1/yr)
+0.012588454676339799
 </pre></div>
 </div>
 </div>
@@ -846,28 +656,30 @@ average growth of 1900 - 2020
 <p><strong>d.</strong> What happens to the numerical model as the number of timesteps increases? Does it look more like the analytical curve, <span class="math notranslate nohighlight">\(e^k(t-1900)\)</span>, or the measured population data, <code class="docutils literal notranslate"><span class="pre">pop</span></code>?</p>
 <ol class="arabic" start="2">
 <li><p>In the freefall example you used smaller time steps to decrease the <strong>truncation error</strong> in our Euler approximation. Another way to decrease approximation error is to continue expanding the Taylor series. Consider the function f(x)</p>
-<p><span class="math notranslate nohighlight">\(f(x)=e^x = 1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\frac{x^4}{4!}+...\)</span></p>
-<p>We can approximate <span class="math notranslate nohighlight">\(e^x\)</span> as <span class="math notranslate nohighlight">\(1+x\)</span> (first order), <span class="math notranslate nohighlight">\(1+x+x^2/2\)</span> (second order), and so on each higher order results in smaller error.</p>
-<p>a. Use the given <code class="docutils literal notranslate"><span class="pre">exptaylor</span></code> function to approximate the value of exp(1) with a second-order Taylor series expansion. What is the relative error compared to <code class="docutils literal notranslate"><span class="pre">np.exp(1)</span></code>?</p>
-<p>b. Time the solution for a second-order Taylor series and a tenth-order Taylor series using <code class="docutils literal notranslate"><span class="pre">%%timeit</span></code>. How long would a 100,000-order series take (approximate this, <strong>DON’T RUN</strong> <code class="docutils literal notranslate"><span class="pre">exptaylor(1,</span> <span class="pre">1000000)</span></code> )</p>
+<p><span class="math notranslate nohighlight">\(f(x)=\sin(x) = x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+...\)</span></p>
+<p>We can approximate <span class="math notranslate nohighlight">\(\sin(x)\)</span> as <span class="math notranslate nohighlight">\(x\)</span> (first order), <span class="math notranslate nohighlight">\(x-x^3/6\)</span> (second order), and so on each higher order results in smaller error.</p>
+<p>a. Use the given <code class="docutils literal notranslate"><span class="pre">sintaylor</span></code> function to approximate the value of <span class="math notranslate nohighlight">\(sin\left(\frac{\pi}{2}\right)\)</span> with a second-order Taylor series expansion. What is the relative error compared to <code class="docutils literal notranslate"><span class="pre">np.sin(1)</span></code>?</p>
+<p>b. Time the solution for a second-order Taylor series and a tenth-order Taylor series using <code class="docutils literal notranslate"><span class="pre">%%timeit</span></code>. How long would a 100,000-order series take (approximate this, <strong>DON’T RUN</strong> <code class="docutils literal notranslate"><span class="pre">sintaylor(1,</span> <span class="pre">1000000)</span></code> )</p>
 <p>c. Plot the relative error as a function of the Taylor series expansion order from first order upwards. (Hint: use method (4) in the comparison methods from the “Truncation and roundoff error accumulation in log-log plot” figure)</p>
 </li>
 </ol>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">factorial</span>
-<span class="k">def</span><span class="w"> </span><span class="nf">exptaylor</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">n</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&#39;&#39;&#39;Taylor series expansion about x=0 for the function e^x</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">sintaylor</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">n</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''Taylor series expansion about x=0 for the function e^x</span>
 <span class="sd">    the full expansion follows the function</span>
-<span class="sd">    e^x = 1+ x + x**2/2! + x**3/3! + x**4/4! + x**5/5! +...&#39;&#39;&#39;</span>
+<span class="sd">    sin(x) = x - x**3/3! + x**5/5! - x**7/7! + x**9/9! +...'''</span>
     <span class="k">if</span> <span class="n">n</span><span class="o">&lt;</span><span class="mi">1</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;lowest order expansion is 0 where e^x = 1&#39;</span><span class="p">)</span>
-        <span class="k">return</span> <span class="mi">1</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">'lowest order expansion is 0 where sin(x) = 0'</span><span class="p">)</span>
+        <span class="k">return</span> <span class="mi">0</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="n">ex</span> <span class="o">=</span> <span class="mi">1</span><span class="o">+</span><span class="n">x</span> <span class="c1"># define the first-order taylor series result</span>
-        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="n">n</span><span class="p">):</span>
-            <span class="n">ex</span><span class="o">+=</span><span class="n">x</span><span class="o">**</span><span class="p">(</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span><span class="o">/</span><span class="n">factorial</span><span class="p">(</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span> <span class="c1"># add the nth-order result for each step in loop</span>
-        <span class="k">return</span> <span class="n">ex</span>
+        <span class="n">sinx</span> <span class="o">=</span> <span class="n">x</span> <span class="c1"># define the first-order taylor series result</span>
+        <span class="n">add_subtract</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">):</span>
+            <span class="n">sinx</span><span class="o">+=</span> <span class="n">add_subtract</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="o">/</span><span class="n">factorial</span><span class="p">(</span><span class="n">i</span><span class="p">)</span> <span class="c1"># add the nth-order result for each step in loop</span>
+            <span class="n">add_subtract</span><span class="o">*=</span> <span class="o">-</span><span class="mi">1</span> <span class="c1"># switch sign +/- each step</span>
+        <span class="k">return</span> <span class="n">sinx</span>
         
 </pre></div>
 </div>
