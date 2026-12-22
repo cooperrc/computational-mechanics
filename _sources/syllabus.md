@@ -1,10 +1,9 @@
 # Syllabus - Computational Mechanics
-## ME 3255 Winter 2026
+## ME 3255 
 - **GitHub page:** [cooperrc/computational-mechanics](https://github.com/cooperrc/computational-mechanics)
 - Submitting assignments: [**HuskyCT**](https://learn.uconn.edu)
 - **JupyterHub server**: <https://nanohub.org/tools/compmech>
-- **ME3255 - Discussions**: [Teams
-  Discussion](https://teams.microsoft.com/l/channel/19%3AUGVRq2ruhBcykC0APhmIkr47kACnUoF3_L6iTZnQy3E1%40thread.tacv2/General?groupId=6a1592e3-c9b5-4d0f-82c9-6fca0ca6a144&tenantId=17f1a87e-2a25-4eaa-b9df-9d439034b080)
+- **ME3255 - Discussions**: [GitHub Discussion](https://github.com/cooperrc/computational-mechanics/discussions)
 
 ## Course Description
 
@@ -170,13 +169,16 @@ Scientists_ 4th edition.
 
 | Item          | Percent | Requirement                                       |
 |---------------|---------|---------------------------------------------------|
-| Participation | 30 %    | Discussion questions on GitHub+, self assessed    |
-| Homework      | 30 %    | Complete the module problem sets                  |
+| Participation | 20 %    | Discussion questions on GitHub+, self assessed    |
+| Homework      | 40 %    | Complete the module problem sets                  |
 | Projects      | 40 %    | Complete the module projects and submit to GitHub |
 
-__Participation__: The participation grade will be self-assigned. During
-week 7 you will submit your current grade and modes of participation,
-then during the final week submit an updated final grade. 
+__Participation__: The participation grade will be self-assessed. Take
+note of how and who you interact with during the course. Your aim is to
+build and support a learning community. We have amazing students in the
+UConn College of Engineering. Talk to each other, solve problems, and
+grow together. You can connect via discussion posts, text, email, IRL,
+etc. 
 
 ## Academic Integrity: 
 - The instructors of this class have a zero-tolerance policy for academic misconduct, that
